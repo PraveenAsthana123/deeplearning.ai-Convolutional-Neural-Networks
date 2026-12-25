@@ -1,35 +1,69 @@
-# deeplearning.ai-Foundations-of-Convolutional-Neural-Networks
-Foundations of Convolutional Neural Networks, deeplearning.ai coursera course
+# deeplearning.ai-Convolutional-Neural-Networks
 
-## Week 1: Foundations of Convolutional Neural Networks
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-Introduction to Convolution, pooling and paddnig.
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-- Familiar formula: conv layer output size = (n + 2*p - k)/s + 1
+## At a glance
 
-- Number of params in ten 3x3x3 filtres: (3x3x3 + 1[bais]) x 10 = 280
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-**Assignment 1:** Implement conv layer in numpy (forward/backward)
+## Technology stack
 
-**Assignment 2:** Intro. to TensoeFlow
 
-## Week 2: Deep convolutional models: case studies
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-ResNet
-- Residual block: [image to be updated]  
-- Why it works? Skip-connection make NNs easy to learn. Prevent gradient vanishing.
+## Architecture
 
-Inception
-- Bottleneck layer: Apply 1x1 conv to shrink channle size 
-- Concatenate output of diffeernt conv routes
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-**Assignment 1:** Intro. to Keras
-- `Input(shape=...) `=> `[Conv2D/BN/ReLU]` x N => `model=Model(input, output)` => `mdoel.compile(...)` => `model.fit(...)`
+### Request flow
 
-**Assignmnet 2:** ResNet50
-- `convolution_block`: A block that reduces dimnesion by 2 using stride2 Conv2D 
-- `identity_block`: Con2D/BN/ReLU => Conv2D/BN => Add => ReLU
-  
-## Week 3: Object detection
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
 
-## Week 4: Special applications: Face recognition & Neural style transfer
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
